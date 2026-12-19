@@ -2,7 +2,9 @@
 
 A bilingual digital heritage website that lets visitors compare the temple today with an interactive reconstruction. The reconstruction presents a research interpretation of the archaeological evidence.
 
-[View the reconstruction](https://tell-basta-temple.vercel.app/#/digital-reconstruction) · [See the site today](https://tell-basta-temple.vercel.app/#/current-condition) · [Open the tour](https://tell-basta-temple.vercel.app/#/virtual-tour)
+[**Live demo · Digital reconstruction**](https://tell-basta-temple.vercel.app/#/digital-reconstruction) · [See the site today](https://tell-basta-temple.vercel.app/#/current-condition) · [Open the tour](https://tell-basta-temple.vercel.app/#/virtual-tour)
+
+[![Arabic reconstruction page showing a model of the temple and its layout](bastet-reconstruction.jpg)](https://tell-basta-temple.vercel.app/#/digital-reconstruction)
 
 ## My contribution
 
@@ -42,6 +44,10 @@ e2e/        Playwright integration tests
 scripts/    Repository validation and audit helpers
 docs/       Tour accuracy and implementation documentation
 ```
+
+## Developer guides
+
+[Technical description in Arabic](TECHNICAL-DESCRIPTION-AR.md) · [Bilingual layout notes](BILINGUAL-RESPONSIVE-CHANGES-AR.md) · [Verification report](ACCEPTANCE-REPORT-AR.md)
 
 ## Installation
 
