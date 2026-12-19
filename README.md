@@ -1,8 +1,19 @@
-# Bastet Temple Digital Heritage Platform
+# Bastet Temple | Tell Basta, Egypt
 
-## Overview
+A bilingual digital heritage website that lets visitors compare the temple today with an interactive reconstruction. The reconstruction presents a research interpretation of the archaeological evidence.
 
-Bastet Temple is a full-stack digital heritage platform for exploring the Temple of Bastet at Tell Basta. The visitor experience is an Arabic RTL and English LTR React application with an interactive Matterport/Three.js tour, verified artifact and hotspot content, authentication, and account-management flows.
+[View the reconstruction](https://tell-basta-temple.vercel.app/#/digital-reconstruction) · [See the site today](https://tell-basta-temple.vercel.app/#/current-condition) · [Open the tour](https://tell-basta-temple.vercel.app/#/virtual-tour)
+
+## My contribution
+
+As a freelance developer on the team, I built responsive React pages, dashboard views and sign-in forms. I connected account screens to FastAPI and contributed to authentication and user management.
+
+## Try the website
+
+1. Compare the current site with the digital reconstruction. Both pages are public.
+2. Switch between Arabic and English. Check the reading direction, navigation order and alignment on a narrow screen.
+3. Sign in to open the interactive 3D tour. Move with WASD or the arrow keys, turn with the mouse and press E or click to inspect an item. Escape releases the pointer.
+4. Select the guided tour for a narrated route through the temple.
 
 ## Features
 
